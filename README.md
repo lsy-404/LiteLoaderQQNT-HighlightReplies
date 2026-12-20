@@ -17,5 +17,3 @@ MutationObserver 监听 DOM 的变化。当 span.q-context-menu-item__text 元�
 git clone或者复制插件文件夹到LiteLoaderQQNT\plugins文件夹下
 
 LiteLoaderQQNT本体：[LiteLoaderQQNT](https://github.com/mo-jinran/LiteLoaderQQNT)
-
-仓库所有者的原创贡献适用 [MIT NC](LICENSE)，上游内容保留 [MIT](LICENSE.upstream) 许可。
